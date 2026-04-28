@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PCH Funding & Founder</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+
+  <!--==================== CSS =========================-->
+  <style>
+    :root {
+      --glass: rgba(255, 255, 255, 0.08);
+      --glass2: rgba(255, 255, 255, 0.12);
+      --border: rgba(255, 255, 255, 0.16);
+      --text: rgba(255, 255, 255, 0.92);
+      --muted: rgba(255, 255, 255, 0.72);
+      --glow1: #00f5a0;
+      --glow2: #00d9f5;
+    }
+
+    /* GLOBAL STYLES */
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      color: var(--text);
+      overflow-x: hidden;
+    }
+
+    /* BACKGROUND BLOBS */
+    .morph-blob {
+      position: fixed;
+      width: 560px;
+      height: 560px;
+      filter: blur(30px);
+      opacity: .55;
+      z-index: -3;
+      border-radius: 42% 58% 56% 44% / 40% 42% 58% 60%;
+      animation: blobMorph 12s ease-in-out infinite alternate,
+        blobFloat 10s ease-in-out infinite;
+      mix-blend-mode: screen;
+      pointer-events: none;
+    }
+
+    .morph-blob.one {
+      left: -180px;
+      top: -140px;
+      background: radial-gradient(circle at 30% 30%, rgba(0, 245, 160, .65), transparent 60%),
+        radial-gradient(circle at 70% 70%, rgba(0, 217, 245, .55), transparent 65%);
+    }
+
+    .morph-blob.two {
+      right: -190px;
+      bottom: -180px;
+      background: radial-gradient(circle at 30% 30%, rgba(0, 217, 245, .62), transparent 60%),
+        radial-gradient(circle at 70% 70%, rgba(0, 245, 160, .50), transparent 65%);
+      animation-delay: -3s;
+    }
+
+    @keyframes blobMorph {
+      0% {
+        border-radius: 42% 58% 56% 44% / 40% 42% 58% 60%;
+      }
+
+      100% {
+        border-radius: 60% 40% 44% 56% / 58% 62% 38% 42%;
+      }
+    }
+
+    @keyframes blobFloat {
+
+      0%,
+      100% {
+        translate: 0 0
+      }
+
+      50% {
+        translate: 0 -22px
+      }
+    }
+
+
+
+    .morph-grid {
+      position: fixed;
+      inset: 0;
+      background:
+        linear-gradient(to right, rgba(255, 255, 255, 0.06) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+      background-size: 70px 70px;
+      opacity: 0.10;
+      mask-image: radial-gradient(circle at 50% 35%, rgba(0, 0, 0, 0.95), transparent 66%);
+      z-index: -4;
+    }
+
+    .vignette {
+      position: fixed;
+      inset: 0;
+      background: radial-gradient(circle at 50% 35%, transparent 40%, rgba(0, 0, 0, 0.45) 100%);
+      z-index: -2;
+    }
+
+
+
+    /* HEADER */
+    .site-header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 50;
+      backdrop-filter: blur(16px);
+      background: rgba(7, 18, 26, 0.55);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .navbar {
+      max-width: 1200px;
+      margin: auto;
+      padding: 14px 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--text);
+      font-weight: 700;
+    }
+
+    .brand img {
+      width: 76px;
+      height: 62px;
+      border-radius: 5%;
+    }
+
+    .btn {
+      padding: 12px 20px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      background: rgba(255, 255, 255, 0.10);
+      color: #fff;
+      text-decoration: none;
+      transition: .3s;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+/* ------------------------------------------------------------------------------ */
+
+.fund1{
+  text-align: center;
+ margin-bottom: 40px;
+}
+.fund2{
+text-align: center;
+margin-bottom: 40px;
+}
+
+/* ------------------------------------------------------------------------------- */
+
+
+    /* ===== SECTIONS ===== */
+    section {
+      padding: 100px 8%;
+      position: relative;
+    }
+
+    /* Alternating backgrounds */
+    section:nth-child(odd) {
+      /* Funding Hero + Donors are odd */
+      background: radial-gradient(1200px 600px at 20% 15%, rgba(0, 245, 160, 0.05), transparent 55%),
+        radial-gradient(1000px 600px at 85% 30%, rgba(0, 217, 245, 0.05), transparent 55%),
+        linear-gradient(135deg, #08131b, #0b1f2d 35%, #0a2535);
+    }
+
+    section:nth-child(even) {
+      /* Fund Allocation + Founder */
+      background: radial-gradient(1200px 600px at 20% 15%, rgba(0, 245, 160, 0.12), transparent 55%),
+        radial-gradient(1000px 600px at 85% 30%, rgba(0, 217, 245, 0.12), transparent 55%),
+        linear-gradient(135deg, #0b1f2d, #0a2535 35%, #08131b);
+    }
+
+    /* Hero / Funding */
+    .hero-wrap {
+      max-width: 1200px;
+      margin: auto;
+      display: grid;
+      grid-template-columns: 1.4fr .6fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .hero-wrap h1 {
+      font-size: clamp(34px, 4vw, 54px);
+      margin-bottom: 15px;
+    }
+
+    .hero-wrap p {
+      color: var(--muted);
+      line-height: 1.7;
+    }
+
+    .hero-logo {
+      text-align: right;
+    }
+
+    .hero-logo img {
+      width: 320px;
+      border-radius: 20px;
+    }
+
+    /* Glass Cards */
+    .section h2 {
+      text-align: center;
+      margin-bottom: 40px;
+      font-size: 30px;
+    }
+
+    .grid {
+      max-width: 1200px;
+      margin: auto;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .glass-card {
+      padding: 24px;
+      border-radius: 24px;
+      background: var(--glass);
+      border: 1px solid var(--border);
+      backdrop-filter: blur(18px);
+      box-shadow: 0 22px 70px rgba(0, 0, 0, 0.30);
+      transition: .3s;
+    }
+
+    .glass-card:hover {
+      transform: translateY(-10px);
+    }
+
+    .glass-card p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .glass-card img {
+      width: 80px;
+      height: auto;
+    }
+
+    /* Donors */
+    .donor-card {
+      text-align: center;
+    }
+
+    .donor-card img {
+      width: 90px;
+      height: 90px;
+      border-radius: 50%;
+      margin-bottom: 10px;
+      border: 3px solid rgba(255, 255, 255, 0.2);
+    }
+
+    .center {
+      text-align: center;
+      margin-top: 50px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    /* Founder Section */
+    .founder-wrap {
+      max-width: 1200px;
+      margin: auto;
+      display: grid;
+      grid-template-columns: 1.3fr .7fr;
+      gap: 20px;
+      align-items: start;
+    }
+
+    .message-box h1 {
+      font-size: 36px;
+      margin-bottom: 20px;
+    }
+
+    .message-box p {
+      line-height: 1.8;
+      color: var(--muted);
+      margin-bottom: 18px;
+      font-size: 16px;
+    }
+
+    .signature {
+      margin-top: 24px;
+      font-weight: 600;
+      background: linear-gradient(90deg, var(--glow1), var(--glow2));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .founder-img {
+      text-align: center;
+      align-self: end;
+    }
+
+    .founder-img img {
+      width: 520px;
+      border: none;
+      box-shadow: none;
+      border-radius: 18px;
+    }
+
+
+    /* FOOTER */
+    footer {
+      padding: 26px 8%;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      color: var(--muted);
+      text-align: center;
+      background: rgba(7, 18, 26, 0.35);
+      backdrop-filter: blur(14px);
+    }
+
+    /* RESPONSIVE */
+    @media(max-width:1000px) {
+      .hero-wrap {
+        grid-template-columns: 1fr
+      }
+
+      .hero-logo {
+        text-align: center;
+        margin-top: 30px
+      }
+
+      .grid {
+        grid-template-columns: repeat(2, 1fr)
+      }
+    }
+
+    @media(max-width:900px) {
+      .founder-wrap {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+
+      .founder-img {
+        align-self: center;
+      }
+
+      .founder-img img {
+        width: 240px;
+        margin-top: 20px;
+      }
+    }
+
+    @media(max-width:640px) {
+      .grid {
+        grid-template-columns: 1fr
+      }
+    }
+  </style>
+</head>
+
+
+<!--========================== Main Code ==========================-->
+<body>
+
+  <div class="morph-blob one"></div>
+  <div class="morph-blob two"></div>
+  <div class="morph-grid"></div>
+  <div class="vignette"></div>
+
+  <header class="site-header">
+    <nav class="navbar">
+      <a class="brand" href="index.html">
+        <img src="Image/P1.png">
+      </a>
+      <a class="btn" href="index.html#future">Back</a>
+    </nav>
+  </header>
+
+
+
+  <!--============================= Section 1: Funding Hero ==============================-->
+  <section>
+    <div class="hero-wrap">
+      <div>
+        <h1>PCH Funding Initiative</h1>
+        <p>PCH Fund supports robotics innovation, research and development, student competitions, workshops, and community 
+          outreach programs. By bringing together resources, expertise, and collective contributions, we create opportunities
+          that empower students to become the innovators and problem-solvers of the future.</p>
+        <p><b>Your small support today can shape the future of our students.</b></p>
+      </div>
+      <div class="hero-logo">
+        <img src="Image/donation.png" alt="PCH Logo">
+      </div>
+    </div>
+  </section>
+
+
+
+  <!--===================== Section 2: Fund Allocation ==================================-->
+  <section>
+    <h2 class="fund1">Where We Spend PCH Fund</h2>
+    <div class="grid">
+      <div class="glass-card">
+        <h3>Programs and Campaigns</h3>
+        <p>We run various creative programs and campaigns related to robotics and technology to empower our students.</p>
+      </div>
+      <div class="glass-card">
+        <h3>Creative Workshops</h3>
+        <p>We organize creative workshops where students design and develop innovative projects, gaining hands-on experience and strengthening their technical and creative skills.</p>
+      </div>
+      <div class="glass-card">
+        <h3>Research and Development</h3>
+        <p>We foster research and development initiatives that transform curiosity into practical innovations, helping students develop skills for the future.</p>
+      </div>
+    </div>
+  </section>
+
+
+
+  <!--==================== Section 3: Donors============================== -->
+  <section>
+    <h2 class="fund2">Our Generous Donors</h2>
+    <div class="grid">
+      <div class="glass-card donor-card">
+        <img src="Image/P1.png">
+        <h3>Ishan Kafle</h3>
+        <p>Rs.1000 </p>
+        <p>Supporter</p>
+      </div>
+      <div class="glass-card donor-card">
+        <img src="https://picsum.photos/200?random=33">
+        <h3>Alumni Name</h3>
+        <p>Rs. </p>
+        <p>Alumni Donor</p>
+      </div>
+      <div class="glass-card donor-card">
+        <img src="https://picsum.photos/200?random=34">
+        <h3>Company Name</h3>
+        <p>Rs. </p>
+        <p>Corporate Sponsor</p>
+      </div>
+    </div>
+    <div class="center">
+      <a href="./budgetData.html" class="btn">VIEW FUND</a>
+      <a href="./budgetData.html" class="btn">DONATION </a>
+    </div>
+  </section>
+
+
+
+
+  <!--========================= Section 4: Founder ==================================-->
+  <section>
+    <div class="founder-wrap">
+      <div class="message-box">
+        <h1>Message from the Founder</h1>
+        <p>Welcome to the Punya Creativity Hub community. Our journey started with a simple idea — to inspire young
+          minds to explore technology, creativity, and innovation.</p>
+        <p>Through robotics, IoT, and digital learning, we aim to empower students to turn their ideas into reality.
+          Every member, mentor, and alumni plays an important role in building this ecosystem of innovation.</p>
+        <p>I believe the future belongs to those who create, experiment, and never stop learning. Together we will
+          continue to build a community where imagination meets technology.</p>
+        <div class="signature">Founder — Punya Creativity Hub</div>
+      </div>
+      <div class="founder-img">
+        <img src="Image/founder.png" alt="Founder">
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 Punya Creativity Hub | Funding Program
+  </footer>
+
+</body>
+
+</html>

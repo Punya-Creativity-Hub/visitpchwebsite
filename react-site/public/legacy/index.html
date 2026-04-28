@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Punya Creativity Hub | Robotics Club</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+  <!------------- Preloader ------------->
+  <div id="preloader" aria-hidden="true">
+    <div class="loader-orb"></div>
+    <p class="loader-text">Loading...</p>
+  </div>
+
+  <!---------------- Extra morphism layers ---------------->
+  <div class="morph-blob one" aria-hidden="true"></div>
+  <div class="morph-blob two" aria-hidden="true"></div>
+  <div class="morph-blob three" aria-hidden="true"></div>
+  <div class="morph-blob four" aria-hidden="true"></div>
+  <div class="morph-grid" aria-hidden="true"></div>
+  <div class="vignette" aria-hidden="true"></div>
+
+  <!-------- Subtle cursor glow (desktop only) ----------------->
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+
+
+  <!--========================== Header ======================================-->
+  <header class="site-header" id="top">
+    <nav class="navbar" aria-label="Primary Navigation">
+      <a class="brand" href="#home">
+        <img src="Image/L1.png" alt="PCH Logo">
+      </a>
+
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a class="nav-link" href="#home">HOME</a></li>
+        <li><a class="nav-link" href="#about">ABOUT</a></li>
+        <li><a class="nav-link" href="#projects">PROGRAM</a></li>
+        <li><a class="nav-link" href="#gallery">GALLERY</a></li>
+        <li><a class="nav-link" href="#future">FUTURE</a></li>
+        <li><a class="nav-link" href="#contact">CONTACT</a></li>
+      </ul>
+    </nav>
+
+    <div class="scroll-progress" aria-hidden="true">
+      <div class="scroll-progress-bar" id="scrollProgressBar"></div>
+    </div>
+  </header>
+
+
+
+  <!--============================== Hero ============================== -->
+  <section class="hero" id="home">
+    <div class="hero-text reveal">
+      <h1>Learning <span>Together</span></h1>
+      <p>Innovate • Create • Inspire</p>
+
+      <div class="hero-actions">
+        <a class="btn ghost" href="./team.html">View Team</a>
+        <a class="btn ghost" href="#contact">Contact us</a>
+      </div>
+
+      <div class="chip-slider" aria-label="Highlights">
+        <div class="chip-track">
+          <div class="chip">IoT and Robotics</div>
+          <div class="chip">Creativity</div>
+          <div class="chip">Automation</div>
+          <div class="chip">Innovation</div>
+
+          <div class="chip" aria-hidden="true">IoT and Robotics</div>
+          <div class="chip" aria-hidden="true">Creativity</div>
+          <div class="chip" aria-hidden="true">Automation</div>
+          <div class="chip" aria-hidden="true">Innovation</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-Image reveal">
+      <div class="hero-media">
+        <img src="Image/L1.png" alt="Robotics club visual" class="parallax" data-speed="0.35" />
+        <div class="hero-ring" aria-hidden="true"></div>
+      </div>
+    </div>
+  </section>
+
+
+
+
+  <!--============================== About ===========================================-->
+  <section class="about reveal" id="about">
+    <h2>About Us</h2>
+    <p>
+      Punya Creativity Hub is a robotics and innovation club dedicated to empowering students 
+      with practical knowledge in robotics, IoT, game development, and automation. We build 
+      real-world projects, promote creative problem-solving skills, and organize various programs
+      and campaigns to inspire innovation and hands-on learning.
+    </p>
+
+    <div class="stats">
+      <div class="stat-card reveal-item">
+        <div class="stat-num">10+</div>
+        <div class="stat-label">Projects & Demos</div>
+      </div>
+      <div class="stat-card reveal-item">
+        <div class="stat-num">50+</div>
+        <div class="stat-label">Learners</div>
+      </div>
+      <div class="stat-card reveal-item">
+        <div class="stat-num">5+</div>
+        <div class="stat-label">Workshops</div>
+      </div>
+    </div>
+  </section>
+
+
+
+  <!--======================School Introduction ======================================-->
+  <section class="school-reveal" id="school">
+    <div class="school-wrap">
+
+      <!--------------------------- Left Content -------------------------->
+      <div class="school-left">
+        <h2>Punya Secondary School</h2>
+        <p>
+            Punya Secondary School is a leading government school in Dhankuta, well equipped with modern laboratories and quality 
+            facilities that enhance effective learning. Our club, in collaboration with Punya Secondary School, actively
+            works in the fields of robotics, technology, and creativity to empower students with practical skills, innovation, 
+            and forward-thinking abilities.
+        </p>
+
+        <div class="school-btn">
+          <a href="https://www.facebook.com/shreepunya.secondaryschool" class="btn magnetic" data-magnetic>
+            Explore More
+          </a>
+        </div>
+      </div>
+
+      <!------------------- Right Image ------------------------->
+      <div class="school-right reveal-item">
+        <img src="Image/punya.png" alt="Punya Secondary School">
+      </div>
+
+    </div>
+  </section>
+
+
+  <!--========================= Programs =============================-->
+  <section class="projects reveal" id="projects">
+    <h2>Our Programs</h2>
+
+    <div class="cards">
+      <div class="card reveal-item">
+        <div class="card-top">
+          <img src="./Image/pchspeech1.png" alt="Program">
+          <span class="tag">Competition</span>
+        </div>
+        <h3>PCH Quiz Competation</h3>
+        <p>Empowering students by spreading knowledge of robotics and technology through engaging quiz competitions.</p>
+        <div class="card-line" aria-hidden="true"></div>
+      </div>
+
+      <div class="card reveal-item">
+        <div class="card-top">
+          <img src="./Image/pchquiz1.png" alt="Program">
+          <span class="tag">Competition</span>
+        </div>
+
+        <h3>PCH Speech Competation</h3>
+        <p>Shaping confident speakers and future innovators through speech competitions.</p>
+        <div class="card-line" aria-hidden="true"></div>
+      </div>
+
+      <div class="card reveal-item">
+        <div class="card-top">
+          <img src="./Image/session2.png" alt="Program">
+          <span class="tag">Session</span>
+        </div>
+
+        <h3>Future Connect Session</h3>
+        <p>Empowering students through expert insights, innovative ideas, and transformative experiences across emerging, and future tech</p>
+        <div class="card-line" aria-hidden="true"></div>
+      </div>
+
+      <div class="card reveal-item">
+        <div class="card-top">
+          <img src="./Image/demo.png" alt="Program">
+          <span class="tag">Demonstration</span>
+        </div>
+
+        <h3>Project Demonstration</h3>
+        <p>From ideas to reality: students build robotics projects and demonstrate them to the public</p>
+        <div class="card-line" aria-hidden="true"></div>
+      </div>
+
+      <div class="card reveal-item">
+        <div class="card-top">
+          <img src="./Image/pchtour.png" alt="Program">
+          <span class="tag">Visit</span>
+        </div>
+
+        <h3>Future Connect Tour</h3>
+        <p>From observation to understanding: students visit real industries to see, learn, and experience how technology shapes the future.</p>
+        <div class="card-line" aria-hidden="true"></div>
+      </div>
+
+      <div class="card reveal-item">
+        <div class="card-top">
+          <img src="./Image/tour.png" alt="Program">
+          <span class="tag">Challenge</span>
+        </div>
+
+        <h3>Innovation Challenge</h3>
+        <p>Creative problem solving competition for students.</p>
+        <div class="card-line" aria-hidden="true"></div>
+      </div>
+    </div>
+  </section>
+
+
+
+  <!--================================ Gallery  ===============================-->
+  <section class="gallery reveal" id="gallery">
+    <h2>PCH Gallery</h2>
+    <p class="section-sub">Where joyful moments meet creative memories.</p>
+
+    <div class="slider" id="slider" aria-roledescription="carousel" aria-label="PCH Gallery Slider">
+      <div class="slides" id="slides">
+        <div class="slide" aria-label="Slide 1"><img src="Image/G25.jpg" alt="Gallery image 1"></div>
+        <div class="slide" aria-label="Slide 1"><img src="Image/G1.jpg" alt="Gallery image 1"></div>
+        <div class="slide" aria-label="Slide 1"><img src="Image/G2.jpg" alt="Gallery image 1"></div>
+        <div class="slide" aria-label="Slide 1"><img src="Image/G3.jpg" alt="Gallery image 1"></div>
+        <div class="slide" aria-label="Slide 1"><img src="Image/G4.jpg" alt="Gallery image 1"></div>
+        <div class="slide" aria-label="Slide 1"><img src="Image/G5.jpg" alt="Gallery image 1"></div>
+        <div class="slide" aria-label="Slide 1"><img src="Image/G26.jpg" alt="Gallery image 1"></div>
+      </div>
+
+      <!--------------- Animated “tap zones” instead of < > arrows -------------------->
+      <button class="tap-zone left" id="tapPrev" aria-label="Previous slide"></button>
+      <button class="tap-zone right" id="tapNext" aria-label="Next slide"></button>
+
+      <div class="slider-hint" aria-hidden="true">
+        <span class="hint-pill">Swipe</span>
+        <span class="hint-pill">Tap</span>
+      </div>
+
+      <div class="dots" id="dots" aria-label="Slide navigation"></div>
+    </div>
+
+    <div class="explore-more">
+      <a class="btn" href="gallery.html">Explore More</a>
+    </div>
+  </section>
+
+
+  <!--======================== Future ========================-->
+  <section class="future reveal" id="future">
+    <div class="future-container">
+
+      <div class="future-card reveal-item">
+        <h2>PCH FUNDING</h2>
+        <img src="Image/F1.png" alt="PCH Funding">
+        <p>
+          Punya Creativity Hub supports innovation through funding opportunities for robotics, IoT, AI, and automation
+          projects.
+        </p>
+
+        <div class="future-actions">
+          <a class="btn future-btn magnetic" data-magnetic href="New.html">
+            Explore More
+          </a>
+        </div>
+      </div>
+
+
+      <div class="future-card reveal-item">
+        <h2>PCH ALUMNI</h2>
+        <img src="Image/alumini1.png" alt="PCH Alumni">
+        <p>
+          Our alumni network consists of passionate innovators and technology enthusiasts who continue to contribute and
+          guide current members.
+        </p>
+
+        <div class="future-actions">
+          <a class="btn future-btn ghost magnetic" data-magnetic href="alumni.html">
+            Explore More
+          </a>
+        </div>
+      </div>
+
+      <div class="future-card reveal-item">
+        <h2>CAMPAIGN</h2>
+        <img src="Image/campaign1.png" alt="PCH Alumni">
+        <p>
+         Be a part of something meaningful—partner with us to empower 
+         young minds through 
+         impactful educational campaigns at Punya Secondary School.
+        </p>
+
+        <div class="future-actions">
+          <a class="btn future-btn ghost magnetic" data-magnetic href="champaigns.html">
+            Explore More
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+
+  <!-- =========================== CONTACT SECTION =========================== -->
+  <section class="contact reveal" id="contact">
+
+    <h2>Contact <span>Us!</span></h2>
+    <p>Send us a message — We’ll reach out soon.</p>
+
+    <div class="contact-wrap">
+
+      <!-- LEFT SIDE -->
+      <div class="contact-left">
+        <div class="contact-card">
+          <div class="contact-mini">
+            <div class="mini-icon">📞</div>
+            <div>
+              <div class="mini-title">Phone</div>
+              <a href="tel:9810517671">9810517671</a>
+            </div>
+          </div>
+
+          <div class="contact-mini">
+            <div class="mini-icon">📧</div>
+            <div>
+              <div class="mini-title">Email</div>
+              <a href="mailto:punyacreativityhub@gmail.com">
+                punyacreativityhub@gmail.com
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-mini">
+            <div class="mini-icon">📍</div>
+            <div>
+              <div class="mini-title">Location</div>
+              <span>Let’s Visit and Connect</span>
+            </div>
+          </div>
+
+          <!--------------------- Google Map ---------------------->
+          <div class="map-glass">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3558.7304469251685!2d87.43054769999999!3d26.8803039!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39ef5b004ce97857%3A0x6df7d0d91c8372de!2sPunya%20Creativity%20Hub!5e0!3m2!1sen!2snp!4v1772185165320!5m2!1sen!2snp"
+              loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen>
+            </iframe>
+          </div>
+        </div>
+      </div>
+
+      <!-------------------------------- RIGHT SIDE (FORM) ------------------------->
+      <div class="contact-right">
+        <form class="form-glass" id="contactForm" autocomplete="off">
+          <!-- Honeypot anti-spam -->
+          <input type="text" name="hp" id="hp" style="display:none">
+
+          <div class="form-head">
+            <div class="form-title">Send Message</div>
+            <div class="form-sub">We’ll reach out soon.</div>
+          </div>
+
+          <div class="field">
+            <input type="text" name="name" id="name" required placeholder=" " />
+            <label for="name">Full Name</label>
+            <span class="focus-line"></span>
+          </div>
+
+          <div class="field">
+            <input type="email" name="email" id="email" required placeholder=" " />
+            <label for="email">Email Address</label>
+            <span class="focus-line"></span>
+          </div>
+
+          <div class="field">
+            <input type="text" name="subject" id="subject" required placeholder=" " />
+            <label for="subject">Subject</label>
+            <span class="focus-line"></span>
+          </div>
+
+          <div class="field">
+            <textarea name="message" id="message" rows="5" required placeholder=" "></textarea>
+            <label for="message">Your Message</label>
+            <span class="focus-line"></span>
+          </div>
+
+          <button class="send-btn magnetic" data-magnetic type="submit" id="sendBtn">
+            <span class="send-glow"></span>
+            <span>Send Message</span>
+          </button>
+
+          <div class="form-toast" id="formToast"></div>
+        </form>
+      </div>
+    </div>
+
+
+    <!------------------------------ Social Media -------------------------------->
+    <div class="social-icons">
+      <a href="https://www.facebook.com/profile.php?id=61562955944976" target="_blank" class="social-link">
+        <i class="fab fa-facebook-f"></i>
+      </a>
+      <a href="#" target="_blank" class="social-link">
+        <i class="fab fa-instagram"></i>
+      </a>
+      <a href="#" target="_blank" class="social-link">
+        <i class="fab fa-youtube"></i>
+      </a>
+      <a href="#" target="_blank" class="social-link">
+        <i class="fab fa-tiktok"></i>
+      </a>
+      <a href="https://www.facebook.com/profile.php?id=61563593607177" target="_blank" class="social-link">
+        <i class="fab fa-facebook-f"></i>
+      </a>
+    </div>
+  </section>
+
+
+
+  <!--====================================== footer =======================================-->
+  <footer>© 2026 Punya Creativity Hub | Robotics Club Nepal</footer>
+
+  <!-- Go to top (upgraded) -->
+  <button class="to-top" id="toTop" aria-label="Back to top">
+    <span class="to-top-glow" aria-hidden="true"></span>
+
+    <!-- SVG icon -->
+    <svg class="to-top-icon" viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M12 4l-7 7 1.4 1.4L11 7.8V20h2V7.8l4.6 4.6L19 11z"></path>
+    </svg>
+  </button>
+
+  <script src="script.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+</body>
+
+</html>

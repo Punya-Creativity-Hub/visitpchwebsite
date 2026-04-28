@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PCH Founder Message</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --text: rgba(255, 255, 255, 0.92);
+            --muted: rgba(255, 255, 255, 0.72);
+            --glow1: #00f5a0;
+            --glow2: #00d9f5;
+        }
+
+        * {
+            box-sizing: border-box
+        }
+
+        body {
+            margin: 0;
+            font-family: Poppins;
+            color: var(--text);
+
+            background: radial-gradient(1200px 600px at 20% 15%, rgba(0, 245, 160, 0.14), transparent 55%),
+                radial-gradient(1000px 600px at 85% 30%, rgba(0, 217, 245, 0.14), transparent 55%),
+                linear-gradient(135deg, #08131b, #0b1f2d 35%, #0a2535);
+
+            overflow-x: hidden;
+        }
+
+        /* ===== BACKGROUND EFFECTS ===== */
+        .morph-blob {
+            position: fixed;
+            width: 560px;
+            height: 560px;
+            filter: blur(30px);
+            opacity: .55;
+            z-index: -3;
+            border-radius: 42% 58% 56% 44% / 40% 42% 58% 60%;
+            animation: blobMorph 12s ease-in-out infinite alternate,
+                blobFloat 10s ease-in-out infinite;
+            mix-blend-mode: screen;
+            pointer-events: none;
+        }
+
+        .morph-blob.one {
+            left: -180px;
+            top: -140px;
+            background:
+                radial-gradient(circle at 30% 30%, rgba(0, 245, 160, .65), transparent 60%),
+                radial-gradient(circle at 70% 70%, rgba(0, 217, 245, .55), transparent 65%);
+        }
+
+        .morph-blob.two {
+            right: -190px;
+            bottom: -180px;
+            background:
+                radial-gradient(circle at 30% 30%, rgba(0, 217, 245, .62), transparent 60%),
+                radial-gradient(circle at 70% 70%, rgba(0, 245, 160, .50), transparent 65%);
+            animation-delay: -3s;
+        }
+
+        @keyframes blobMorph {
+            0% {
+                border-radius: 42% 58% 56% 44% / 40% 42% 58% 60%;
+                transform: rotate(0deg) scale(1);
+            }
+
+            100% {
+                border-radius: 60% 40% 44% 56% / 58% 62% 38% 42%;
+                transform: rotate(18deg) scale(1.07);
+            }
+        }
+
+        @keyframes blobFloat {
+
+            0%,
+            100% {
+                translate: 0 0
+            }
+
+            50% {
+                translate: 0 -22px
+            }
+        }
+
+        .morph-grid {
+            position: fixed;
+            inset: 0;
+
+            background:
+                linear-gradient(to right, rgba(255, 255, 255, 0.06) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+
+            background-size: 70px 70px;
+            opacity: 0.10;
+
+            mask-image: radial-gradient(circle at 50% 35%, rgba(0, 0, 0, 0.95), transparent 66%);
+
+            z-index: -4;
+        }
+
+        .vignette {
+            position: fixed;
+            inset: 0;
+            background: radial-gradient(circle at 50% 35%, transparent 40%, rgba(0, 0, 0, 0.45) 100%);
+            z-index: -2;
+        }
+
+        /* HEADER */
+
+        .site-header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 50;
+
+            backdrop-filter: blur(16px);
+            background: rgba(7, 18, 26, 0.55);
+
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .navbar {
+            max-width: 1200px;
+            margin: auto;
+
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+            padding: 14px 20px;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+
+            text-decoration: none;
+            color: white;
+            font-weight: 700;
+        }
+
+        .brand img {
+            width: 42px;
+            height: 42px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        .btn {
+            padding: 10px 18px;
+            border-radius: 999px;
+            border: 1px solid rgba(255, 255, 255, 0.14);
+            background: rgba(255, 255, 255, 0.10);
+            color: white;
+            text-decoration: none;
+        }
+
+        .btn:hover {
+            background: rgba(255, 255, 255, 0.16);
+        }
+
+        /* SECTION */
+
+        .founder-section {
+            padding: 120px 4% 0px;
+        }
+
+        .founder-wrap {
+            max-width: 1200px;
+            margin: auto;
+
+            display: grid;
+            grid-template-columns: 1.3fr .7fr;
+            gap: 2px;
+            align-items: start;
+        }
+
+        /* TEXT */
+        .message-box h1 {
+            font-size: 36px;
+            margin-bottom: 20px;
+        }
+
+        .message-box p {
+            line-height: 1.8;
+            color: var(--muted);
+            margin-bottom: 18px;
+            font-size: 16px;
+        }
+
+        .signature {
+            margin-top: 24px;
+            font-weight: 600;
+
+            background: linear-gradient(90deg, var(--glow1), var(--glow2));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* IMAGE */
+        .founder-img {
+            text-align: center;
+            align-self: end;
+            justify-content: end;
+            /* IMAGE MOVES TO BOTTOM */
+        }
+
+        .founder-img img {
+            width: 520px;
+            border: none;
+            box-shadow: none;
+            border-radius: 18px;
+        }
+
+        /* FOOTER */
+
+        footer {
+            padding: 26px 8%;
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+            color: rgba(255, 255, 255, 0.70);
+            text-align: center;
+
+            background: rgba(7, 18, 26, 0.35);
+            backdrop-filter: blur(14px);
+        }
+
+        /* RESPONSIVE */
+
+        @media(max-width:900px) {
+
+            .founder-wrap {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .founder-img {
+                align-self: center;
+            }
+
+            .founder-img img {
+                width: 240px;
+                margin-top: 20px;
+            }
+
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="morph-blob one"></div>
+    <div class="morph-blob two"></div>
+    <div class="morph-grid"></div>
+    <div class="vignette"></div>
+
+    <header class="site-header">
+
+        <nav class="navbar">
+
+            <a class="brand" href="index.html">
+                <img src="https://picsum.photos/90/90?random=777">
+                <span>PCH</span>
+            </a>
+
+            <a class="btn" href="index.html">Back</a>
+
+        </nav>
+
+    </header>
+
+
+    <section class="founder-section">
+
+        <div class="founder-wrap">
+
+            <div class="message-box">
+
+                <h1>Message from the Founder</h1>
+
+                <p>
+                    Welcome to the Punya Creativity Hub community. Our journey started with a simple idea — to inspire
+                    young minds to explore technology, creativity, and innovation.
+                </p>
+
+                <p>
+                    Through robotics, IoT, and digital learning, we aim to empower students to turn their ideas into
+                    reality. Every member, mentor, and alumni plays an important role in building this ecosystem of
+                    innovation.
+                </p>
+
+                <p>
+                    I believe the future belongs to those who create, experiment, and never stop learning. Together we
+                    will continue to build a community where imagination meets technology.
+                </p>
+
+                <div class="signature">
+                    Founder — Punya Creativity Hub
+                </div>
+
+            </div>
+
+            <div class="founder-img">
+                <img src="Image/founder.png" alt="Founder">
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer>
+        © 2026 Punya Creativity Hub
+    </footer>
+
+</body>
+
+</html>

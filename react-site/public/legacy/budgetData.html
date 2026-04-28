@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PCH Funding & Founder</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --glass: rgba(255, 255, 255, 0.08);
+      --border: rgba(255, 255, 255, 0.16);
+      --text: rgba(255, 255, 255, 0.92);
+      --muted: rgba(255, 255, 255, 0.72);
+      --glow1: #00f5a0;
+      --glow2: #00d9f5;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      color: var(--text);
+      overflow-x: hidden;
+      background: linear-gradient(135deg, #08131b, #0b1f2d 35%, #0a2535);
+    }
+
+    /* HEADER */
+    .site-header {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      backdrop-filter: blur(16px);
+      background: rgba(7, 18, 26, 0.55);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .navbar {
+      max-width: 1200px;
+      margin: auto;
+      padding: 14px 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .brand img {
+      width: 76px;
+    }
+
+    .btn {
+      padding: 12px 20px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      background: rgba(255, 255, 255, 0.10);
+      color: #fff;
+      text-decoration: none;
+      transition: .3s;
+      margin: 5px;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    section {
+      padding: 100px 8%;
+    }
+
+    /* HERO */
+    .hero-wrap {
+      max-width: 1200px;
+      margin: auto;
+      display: grid;
+      grid-template-columns: 1.4fr .6fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .hero-wrap h1 {
+      font-size: clamp(34px, 4vw, 54px);
+    }
+
+    .hero-wrap p {
+      color: var(--muted);
+    }
+
+    .hero-logo {
+      text-align: right;
+    }
+
+    .hero-logo img {
+      width: 220px;
+      border-radius: 20px;
+    }
+
+    /* SMALL RIGHT SHIFT */
+    .hero-wrap>div:first-child {
+      margin-left: 20px;
+    }
+
+    .hero-logo {
+      margin-right: -20px;
+    }
+
+    /* DONOR SECTION */
+    .grid {
+      max-width: 1200px;
+      margin: auto;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .glass-card {
+      padding: 24px;
+      border-radius: 24px;
+      background: var(--glass);
+      border: 1px solid var(--border);
+      text-align: center;
+    }
+
+    .center {
+      display: flex;
+      text-align: center;
+      justify-content: center;
+      gap: 20px;
+      margin-top: 40px;
+    }
+
+    /* FOOTER */
+    footer {
+      padding: 26px 8%;
+      text-align: center;
+      color: var(--muted);
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      background: rgba(7, 18, 26, 0.35);
+      backdrop-filter: blur(14px);
+    }
+
+    /* RESPONSIVE */
+    @media(max-width:900px) {
+      .hero-wrap {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+
+      .hero-wrap>div:first-child {
+        margin-left: 0;
+      }
+
+      .hero-logo {
+        margin-right: 0;
+        text-align: center;
+      }
+
+      .grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <nav class="navbar">
+      <a class="brand" href="#">
+        <img src="Image/P1.png">
+      </a>
+      <a class="btn" href="./New.html">Back</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section>
+    <div class="hero-wrap">
+      <div>
+        <h2>Our Fund Expenses & Transparency</h2>
+        <p> At Punya Creativity Hub, we ensure that every contribution is used responsibly and effectively to support
+          student innovation, robotics education, and community development programs.
+          All fund expenses are carefully planned, recorded, and shared to maintain complete accountability. We believe
+          in transparency so every donor can see the real impact of their support.</p>
+        <p><b>Your small support today can shape the future of our students.</b></p>
+      </div>
+
+      <div class="hero-logo">
+        <img src="Image/dbox.png">
+      </div>
+    </div>
+    <div class="center">
+      <a href="https://docs.google.com/spreadsheets/d/1UxSUBrvVDj0Qn7f_0Iq5tBsoYtsCRVqm5zbXJ_IiN40/edit?usp=sharing"
+        class="btn">VIEW FUND</a>
+      <a href="./index.html#contact" class="btn">DONATION</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    © 2026 Punya Creativity Hub | Funding Program
+  </footer>
+
+</body>
+
+</html>

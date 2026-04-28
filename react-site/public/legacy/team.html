@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Team Hierarchy</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="team.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+
+  <!--=============================== CSS =================================-->
+  <style>
+   /* HEADER */
+.site-header1 {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  backdrop-filter: blur(14px);
+  background: linear-gradient(135deg, #143060, #153053); /* Dark blue gradient */
+  border-bottom: 1px solid rgba(13, 22, 79, 0.1);
+  z-index: 1000;
+}
+
+/* NAVBAR */
+.navbar {
+  max-width: 100%;
+  margin: auto;
+  padding: 14px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* LOGO */
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: white;
+  font-weight: 700;
+  font-size: 18px;
+}
+
+.brand img {
+  width: 40px;
+  height: 40px;
+  border-radius: 20%;
+}
+
+/* NAV LINKS */
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #e0f2ff; /* slightly soft blue-white */
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #4cc9f0; /* blue hover */
+}
+
+/* HAMBURGER */
+.menu-toggle {
+  display: none;
+  font-size: 26px;
+  cursor: pointer;
+  color: white;
+}
+
+/* SCROLL BAR */
+.scroll-progress {
+  height: 3px;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.scroll-progress-bar {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, #4cc9f0, #4895ef); /* blue gradient */
+}
+
+    /* ======================
+   MOBILE RESPONSIVE
+====================== */
+
+    @media (max-width:900px) {
+
+      .menu-toggle {
+        display: block;
+      }
+
+      .nav-links {
+        position: absolute;
+        top: 65px;
+        right: 0;
+        background: #0b1f2d;
+        width: 220px;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 20px;
+        gap: 15px;
+        transform: translateX(100%);
+        transition: 0.3s;
+      }
+      .nav-links.active {
+        transform: translateX(0);
+      }
+    }
+  </style>
+</head>
+
+
+
+
+<!--================== Main Code ======================-->
+<body>
+  <div class="morph-blob one" aria-hidden="true"></div>
+  <div class="morph-blob two" aria-hidden="true"></div>
+  <div class="morph-grid" aria-hidden="true"></div>
+  <div class="vignette" aria-hidden="true"></div>
+
+  <header class="site-header1">
+    <nav class="navbar compact1">
+      <a class="brand" href="index.html#home">
+        <img src="./Image/L1.png" alt="PCH Logo">
+      </a>
+
+      <a class="btn ghost magnetic" data-magnetic href="index.html#future">Back</a>
+    </nav>
+
+    <div class="scroll-progress" aria-hidden="true">
+      <div class="scroll-progress-bar"></div>
+    </div>
+  </header>
+
+
+  <!--=================== TEAM SECTION =============================-->
+  <section class="team-hierarchy" id="team">
+    <h2>Our Team</h2>
+    <div class="team-container">
+
+      <!-- PRESIDENT -->
+      <div class="level president">
+        <div class="member-card">
+          <img src="./Image/garima.png" alt="President">
+          <h4>President</h4>
+          <p>Garima Basnet</p>
+        </div>
+      </div>
+
+
+
+      <!--====================== VICE + SECRETARY ========================-->
+      <div class="level vice-secretary">
+        <div class="member-card">
+          <img src="./Image/safalta.png" alt="Vice President">
+          <h4>Vice President & Ambassador</h4>
+          <p>Safalta Chemjong</p>
+        </div>
+
+        <div class="member-card">
+          <img src="./Image/yatharth.jpg" alt="Secretary">
+          <h4>Secretary</h4>
+          <p>Yartharth Katwal</p>
+        </div>
+
+        <div class="member-card">
+          <img src="./Image/myronthapa.png" alt="Vice Secretary">
+          <h4>Vice Secretary</h4>
+          <p>Myron Thapa</p>
+        </div>
+      </div>
+
+
+
+      <!--================== CORE MEMBERS =====================-->
+      <div class="level core-members">
+        <div class="member-card">
+          <img src="./Image/Sargam.png" alt="Core member">
+          <h4>Treasurer</h4>
+          <p>Sargam Lingthep</p>
+        </div>
+
+        <div class="member-card">
+          <img src="https://picsum.photos/200/200?random=306" alt="Core member">
+          <h4>Core Member</h4>
+          <p>Aasha Rai</p>
+        </div>
+
+        <div class="member-card">
+          <img src="./Image/mingshoma.png" alt="Core member">
+          <h4>Core Member</h4>
+          <p>Mingsoma Limbu</p>
+        </div>
+
+        <div class="member-card">
+          <img src="./Image/dipson.png" alt="Core member">
+          <h4>Core Member</h4>
+          <p>Uma Limbu</p>
+        </div>
+      </div>
+
+      <!--==================== COORDINATORS=================== -->
+      <div class="level coordinators">
+        <div class="member-card">
+          <img src="https://picsum.photos/200/200?random=309" alt="Coordinator">
+          <h4>Core Member</h4>
+          <p>Sima Khadka</p>
+        </div>
+
+        <div class="member-card">
+          <img src="https://picsum.photos/200/200?random=309" alt="Coordinator">
+          <h4>Core Member</h4>
+          <p>Abhishek Limbu</p>
+        </div>
+
+        <div class="member-card">
+          <img src="https://picsum.photos/200/200?random=309" alt="Coordinator">
+          <h4>Core Member</h4>
+          <p>Sumi Limbu</p>
+        </div>
+
+        <div class="member-card">
+          <img src="./Image/asubedi.png" alt="Coordinator">
+          <h4>Core Member</h4>
+          <p>Abishek Subedi</p>
+        </div>
+      </div>
+
+      <div class="level coordinators">
+        <div class="member-card">
+          <img src="./Image/bibas.png" alt="Coordinator">
+          <h4>Core Member</h4>
+          <p>Bibas Rai</p>
+        </div>
+
+        <div class="member-card">
+          <img src="./Image/nicema.png" alt="Coordinator">
+          <h4>Core Member</h4>
+          <p>Nicema Limbu</p>
+        </div>
+
+        <div class="member-card">
+          <img src="./Image/dipson.png" alt="Coordinator">
+          <h4>Core Member</h4>
+          <p>Dipson Rai</p>
+        </div>
+
+        <div class="member-card">
+          <img src="https://picsum.photos/200/200?random=309" alt="Coordinator">
+          <h4>Core Member</h4>
+          <p>Sniha Sherpa</p>
+        </div>
+      </div>
+
+      <div class="level coordinators">
+        <div class="member-card">
+          <img src="./Image/" alt="Coordinator">
+          <h4>Core Member</h4>
+          <p>Diya Limbu</p>
+        </div>
+
+        <div class="member-card">
+          <img src="./Image/tangnam.png" alt="Coordinator">
+          <h4>Core Member</h4>
+          <p>Ingnam Chemjong</p>
+        </div>
+
+
+
+        <div class="member-card">
+          <img src="./Image/tagera.png" alt="Coordinator">
+          <h4>Core Member</h4>
+          <p>Tagera Chemjong</p>
+        </div>
+      </div>
+
+
+      <div class="level coordinators">
+        <div class="member-card">
+          <img src="./Image/sTeknath.png" alt="Coordinator">
+          <h4>Supervisor</h4>
+          <p>Teknath Limbu</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+  <!--=================================== Batch Alpha(2024-2025) ==========================================-->
+  <section class="team-hierarchy" id="team">
+    <h2>Batch Alpha</h2>
+     <h3>(2024-2025)</h3>
+    <div class="team-container">
+
+      <!---------------- PRESIDENT -------------------->
+      <div class="level president">
+        <div class="member-card">
+          <img src="./Image/Dilhang.jpg" alt="President">
+          <h4>President</h4>
+          <p>Garima Basnet</p>
+        </div>
+      </div>
+
+      <!----------------- VICE + SECRETARY -------------------->
+      <div class="level vice-secretary">
+        <div class="member-card">
+          <img src="./Image/A1lagat.jpg" alt="Vice President">
+          <h4>Vice President & Ambassador</h4>
+          <p>Lagat Rai</p>
+        </div>
+
+        <div class="member-card">
+          <img src="./Image/aayushchemjong.png" alt="Secretary">
+          <h4>Secretary</h4>
+          <p>Aayush Chemjong</p>
+        </div>
+
+        <div class="member-card">
+          <img src="./Image/sushantkoirala.png" alt="Vice Secretary">
+          <h4>Vice Secretary</h4>
+          <p>Sushant Koirala</p>
+        </div>
+      </div>
+
+
+      <!-----------------------------TREASURER AND CORE MEMBERS -------------------------->
+      <div class="level core-members">
+        <div class="member-card">
+          <img src="./Image/aayushrai.jpg" alt="Core member">
+          <h4>Treasurer</h4>
+          <p>Aayush Rai</p>
+        </div>
+
+        <div class="member-card">
+          <img src="./Image/rohan.jpg" alt="Core member">
+          <h4>Core Member</h4>
+          <p>Rohan Rai</p>
+        </div>
+
+        <div class="member-card">
+          <img src="./Image/yunesh.png" alt="Core member">
+          <h4>Core Member</h4>
+          <p>Yunesh Rai</p>
+        </div>
+
+        <div class="member-card">
+          <img src="./Image/esmeelimbu.png" alt="Core member">
+          <h4>Core Member</h4>
+          <p>Esmee Limbu</p>
+        </div>
+      </div>
+
+      <!------------------- CORE MEMBER ----------------->
+      <div class="level coordinators">
+        <div class="member-card">
+          <img src="./Image/bipron.png" alt="Coordinator">
+          <h4>Core Member</h4>
+          <p>Bipran Ghimire</p>
+        </div>
+
+        <div class="member-card">
+          <img src="./Image/sobhika.png" alt="Coordinator">
+          <h4>Core Member</h4>
+          <p>Sobhika Chemjong</p>
+        </div>
+
+        <div class="member-card">
+          <img src="./Image/muksam.png" alt="Coordinator">
+          <h4>Core Member</h4>
+          <p>Muksam Chemjong</p>
+        </div>
+      </div>
+
+    <div class="level coordinators">
+      <div class="member-card">
+        <img src="./Image/yatharth.jpg" alt="Coordinator">
+        <h4>Core Member</h4>
+        <p>Yatharth Katwal</p>
+      </div>
+
+      <div class="member-card">
+        <img src="./Image/numa.jpg" alt="Coordinator">
+        <h4>Core Member</h4>
+        <p>Numa Limbu</p>
+      </div>
+
+      <div class="member-card">
+        <img src="./Image/myronthapa.png" alt="Coordinator">
+        <h4>Core Member</h4>
+        <p>Myron Thapa</p>
+      </div>
+
+      <div class="member-card">
+        <img src="./Image/mingshoma.png" alt="Coordinator">
+        <h4>Core Member</h4>
+        <p>Mingsoma Limbu</p>
+      </div>
+    </div>
+
+      <div class="level coordinators">
+        <div class="member-card">
+          <img src="./Image/lajima.png" alt="Coordinator">
+          <h4>Core Member</h4>
+          <p>Lagima Limbu</p>
+        </div>
+
+        <div class="member-card">
+          <img src="./Image/dipson.png" alt="Coordinator">
+          <h4>Core Member</h4>
+          <p>Dipson Rai</p>
+        </div>
+
+        <div class="member-card">
+          <img src="./Image/bibas.png" alt="Coordinator">
+          <h4>Core Member</h4>
+          <p>Bibas Rai</p>
+        </div>
+      </div>
+
+      <!----------------------- Coordinator  ----------------------->
+      <div class="level coordinators">
+        <div class="member-card">
+          <img src="./Image/sanginghimire.png" alt="Coordinator">
+          <h4>Core Coordinator</h4>
+          <p>Sangin Ghimire</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</body>
+
+</html>

@@ -1,0 +1,175 @@
+/* =========================HEADER========================= */
+.site-header1 {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  backdrop-filter: blur(14px);
+  background: rgba(7, 18, 26, 0.55);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  z-index: 1000;
+}
+
+.navbar {
+  max-width: 1200px;
+  margin: auto;
+  padding: 14px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: white;
+  font-weight: 700;
+  font-size: 18px;
+}
+
+.brand img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+.menu-toggle {
+  display: none;
+  font-size: 26px;
+  cursor: pointer;
+  color: white;
+}
+
+.scroll-progress {
+  height: 3px;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.scroll-progress-bar {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, #00f5a0, #00d9f5);
+}
+
+/* =========================
+   TEAM SECTION
+========================= */
+.team-hierarchy {
+  padding: 80px 20px 60px; /* extra top space for fixed header */
+}
+
+/* Alternate backgrounds */
+.team-hierarchy:nth-of-type(odd) {
+  background: rgba(10, 18, 28, 0.35);
+}
+
+.team-hierarchy:nth-of-type(even) {
+  background: rgba(20, 30, 45, 0.55);
+}
+
+/* =========================
+   CONTAINER & LEVELS
+========================= */
+.team-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 42px;
+}
+
+.level {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+.team-hierarchy h3{
+  /* justify-content: center;
+  align-items: center; */
+  /* padding-top: -30px; */
+  padding-bottom: 20px;
+   margin-top:-10px;
+    text-align: center;
+  color: aqua;
+}
+
+/* =========================
+   MEMBER CARD
+========================= */
+.member-card {
+  width: 230px;
+  padding: 18px 16px;
+  border-radius: 18px;
+  text-align: center;
+
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  backdrop-filter: blur(16px);
+
+  box-shadow: 0 18px 60px rgba(0, 0, 0, 0.26);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.member-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.34);
+}
+
+/* =========================
+   IMAGE
+========================= */
+.member-card img {
+  width: 92px;
+  height: 92px;
+  border-radius: 50%;
+  object-fit: cover;
+
+  border: 3px solid rgba(67, 170, 139, 0.75);
+  box-shadow: 0 14px 35px rgba(0, 0, 0, 0.28);
+
+  margin-bottom: 10px;
+}
+
+/* =========================
+   TEXT
+========================= */
+.member-card h4 {
+  font-size: 15px;
+  margin-bottom: 4px;
+}
+
+.member-card p {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.78);
+}
+
+/* =========================
+   MOBILE RESPONSIVE
+========================= */
+@media (max-width: 900px) {
+  .menu-toggle {
+    display: block;
+  }
+}
+
+@media (max-width: 768px) {
+  .team-container {
+    gap: 30px;
+  }
+
+  .level {
+    gap: 14px;
+  }
+
+  .member-card {
+    width: 45%;
+  }
+}
+
+@media (max-width: 480px) {
+  .member-card {
+    width: 100%;
+  }
+}

@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>PCH Funding</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+
+  <!--================================= CSS ==============================-->
+  <style>
+    :root{
+      --glass: rgba(255,255,255,0.08);
+      --glass2: rgba(255,255,255,0.12);
+      --border: rgba(255,255,255,0.16);
+      --text: rgba(255,255,255,0.92);
+      --muted: rgba(255,255,255,0.72);
+      --glow1: #00f5a0;
+      --glow2: #00d9f5;
+    }
+
+    *{ box-sizing: border-box; }
+    body{
+      margin:0;
+      font-family: "Poppins", sans-serif;
+      color: var(--text);
+      background: radial-gradient(1200px 600px at 20% 15%, rgba(0,245,160,0.14), transparent 55%),
+                  radial-gradient(1000px 600px at 85% 30%, rgba(0,217,245,0.14), transparent 55%),
+                  linear-gradient(135deg, #08131b, #0b1f2d 35%, #0a2535);
+      overflow-x:hidden;
+    }
+
+    /* ===== Background Blobs ===== */
+    .morph-blob{
+      position: fixed;
+      width: 560px;
+      height: 560px;
+      filter: blur(30px);
+      opacity: .55;
+      z-index: -3;
+      border-radius: 42% 58% 56% 44% / 40% 42% 58% 60%;
+      animation: blobMorph 12s ease-in-out infinite alternate,
+                 blobFloat 10s ease-in-out infinite;
+      mix-blend-mode: screen;
+      pointer-events:none;
+    }
+    .morph-blob.one{
+      left: -180px; top: -140px;
+      background: radial-gradient(circle at 30% 30%, rgba(0,245,160,.65), transparent 60%),
+                  radial-gradient(circle at 70% 70%, rgba(0,217,245,.55), transparent 65%);
+    }
+    .morph-blob.two{
+      right: -190px; bottom: -180px;
+      background: radial-gradient(circle at 30% 30%, rgba(0,217,245,.62), transparent 60%),
+                  radial-gradient(circle at 70% 70%, rgba(0,245,160,.50), transparent 65%);
+    }
+
+    @keyframes blobMorph{
+      0%{ border-radius: 42% 58% 56% 44% / 40% 42% 58% 60%; }
+      100%{ border-radius: 60% 40% 44% 56% / 58% 62% 38% 42%; }
+    }
+    @keyframes blobFloat{
+      0%,100%{ translate:0 0 }
+      50%{ translate:0 -22px }
+    }
+
+    
+
+    /* ===== Header ===== */
+    .site-header{
+      position: fixed;
+      top:0; left:0; right:0;
+      z-index:50;
+      backdrop-filter: blur(16px);
+      background: rgba(7, 18, 26, 0.55);
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+    .navbar{
+      max-width:1200px;
+      margin:auto;
+      padding:14px 18px;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+    }
+    .brand{
+      display:flex;
+      align-items:center;
+      gap:10px;
+      text-decoration:none;
+      color:var(--text);
+      font-weight:700;
+    }
+    .brand img{
+      width:56px;height:42px;border-radius:5%;
+    }
+
+    .btn{
+      padding:12px 20px;
+      border-radius:999px;
+      border:1px solid rgba(255,255,255,0.14);
+      background: rgba(255,255,255,0.10);
+      color:#fff;
+      text-decoration:none;
+      transition:.3s;
+    }
+    .btn:hover{ transform:translateY(-2px); }
+
+    /* ===== Hero ===== */
+    .fund-hero{
+      padding:140px 8% 80px;
+    }
+    .hero-wrap{
+      max-width:1200px;
+      margin:auto;
+      display:grid;
+      grid-template-columns:1.4fr .6fr;
+      gap:40px;
+      align-items:center;
+    }
+    .hero-wrap h1{
+      font-size:clamp(34px,4vw,54px);
+      margin-bottom:15px;
+    }
+    .hero-wrap p{
+      color:var(--muted);
+      line-height:1.7;
+    }
+    .hero-logo{
+      text-align:right;
+    }
+    .hero-logo img{
+      width:460px;
+      border-radius:20px;
+      /* border:1px solid var(--border); */
+      backdrop-filter:blur(20px);
+    }
+
+    /* ===== Glass Cards ===== */
+    .section{
+      padding:60px 8%;
+    }
+    .section h2{
+      text-align:center;
+      margin-bottom:40px;
+      font-size:30px;
+    }
+
+    .grid{
+      max-width:1200px;
+      margin:auto;
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:22px;
+    }
+
+    .glass-card{
+      padding:24px;
+      border-radius:24px;
+      background: var(--glass);
+      border:1px solid var(--border);
+      backdrop-filter: blur(18px);
+      box-shadow:0 22px 70px rgba(0,0,0,0.30);
+      transition:.3s;
+    }
+    .glass-card:hover{
+      transform:translateY(-10px);
+    }
+
+    .glass-card p{
+      color:var(--muted);
+      font-size:14px;
+    }
+
+    .glass-card img {
+
+      width: 80px;
+      height: auto;
+    }
+
+    /* ===== Donors ===== */
+    .donor-card{
+      text-align:center;
+    }
+    .donor-card img{
+      width:90px;height:90px;border-radius:50%;
+      margin-bottom:10px;
+      border:3px solid rgba(255,255,255,0.2);
+    }
+
+    .center{
+      text-align:center;
+      margin-top:50px;
+    }
+
+    footer{
+      padding:26px;
+      text-align:center;
+      background: rgba(7,18,26,0.35);
+      border-top:1px solid rgba(255,255,255,0.08);
+      color:var(--muted);
+    }
+
+
+    /* ---------------------CSS Responsive------------------------- */
+    @media(max-width:1000px){
+      .hero-wrap{grid-template-columns:1fr}
+      .hero-logo{text-align:center;margin-top:30px}
+      .grid{grid-template-columns:repeat(2,1fr)}
+    }
+    @media(max-width:640px){
+      .grid{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+
+
+<!--=========================== HTML Code ========================-->
+<body>
+<div class="morph-blob one"></div>
+<div class="morph-blob two"></div>
+
+<header class="site-header">
+  <nav class="navbar">
+    <a class="brand" href="index.html">
+      <img src="Image/P1.png">
+    </a>
+    <a class="btn" href="index.html#future">Back</a>
+  </nav>
+</header>
+
+
+
+
+<!--=================== Fund Home Page ===================-->
+<section class="fund-hero">
+  <div class="hero-wrap">
+    <div>
+      <h1>PCH Funding Initiative</h1>
+      <p>
+        PCH Fund supports robotics innovation, research development,
+        student competitions, workshops and community outreach programs.
+        Through collective contribution, we empower future innovators.
+      </p>
+        <p><b>
+          Your small support today can shape the future of our students.
+        </b>
+        
+      </p>
+    </div>
+
+    <div class="hero-logo">
+      <img src="Image/cdonation.png" alt="PCH Logo">
+    </div>
+  </div>
+</section>
+
+
+<!--=============== Fund Expenses Section  ====================-->
+<section class="section">
+  <h2>Where We Spend PCH Fund</h2>
+  <div class="grid">
+    <div class="glass-card">
+      <h3>Program Exucation</h3>
+      <p>Components, sensors, microcontrollers and prototype building.</p>
+    </div>
+    <div class="glass-card">
+      <h3>Creative Workshops</h3>
+      <p>AI, IoT, Automation and technical skill development sessions.</p>
+    </div>
+    <div class="glass-card">
+      <h3>Research and Development</h3>
+      <p>Encouraging student innovation and product development.</p>
+    </div>
+  </div>
+</section>
+
+
+<!--=============== Donar Section ====================-->
+<section class="section">
+  <h2>Our Generous Donors</h2>
+  <div class="grid">
+    <div class="glass-card donor-card">
+      <img src="Image/P1.png">
+      <h3>Dilhang Limbu</h3>
+      <p>Rs. </p>
+      <p>Founder Supporter</p>
+    </div>
+    <div class="glass-card donor-card">
+      <img src="https://picsum.photos/200?random=33">
+      <h3>Alumni Name</h3>
+      <p>Rs. </p>
+      <p>Alumni Donor</p>
+    </div>
+    <div class="glass-card donor-card">
+      <img src="https://picsum.photos/200?random=34">
+      <h3>Company Name</h3>
+      <p>Rs. </p>
+      <p>Corporate Sponsor</p>
+    </div>
+  </div>
+
+  <div class="center">
+    <a href="index.html#contact" class="btn">Apply for Donation</a>
+  </div>
+</section>
+
+<!--=============== Footer ==============-->
+<footer>
+© 2026 Punya Creativity Hub | Funding Program
+</footer>
+
+</body>
+</html>
